@@ -2,7 +2,7 @@
  "versionCode": 11,
  "versionName": "2.0",
  "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.0/valorant-skin-shop.apk",
- "notes": "v2.0 전체 성능·메모리 최적화: 고정 스레드 풀(요청당 스레드 제거), 단일 복사 파일 I/O·1MB 청크, 첫 화면 번들 지연 로딩, 검색 120ms 디바운스·가상 스크롤(content-visibility), 필터 제자리 갱신·미리보기 메모리 정리",
- "sha256": "2b0cbc019f9d718524a5af64886b1ad92cfc567da27678cb8691fea655d308e6",
+ "notes": "v2.0 전체 성능·메모리 최적화: 고정 스레드 풀(요청당 스레드 제거), 파일 I/O 단일 복사·1MB 청크, 첫 화면 번들 지연 로딩, 검색 120ms 디바운스·가상 스크롤(content-visibility), 필터 제자리 갱신·미리보기 메모리 정리",
+ "sha256": "abf53902872e40f9bc83c9572ba24dfda24e3d0457ad39706860032c9545042e",
  "size": 287929
 }
