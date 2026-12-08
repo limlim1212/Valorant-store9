@@ -1,8 +1,8 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
- "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v1.8/valorant-skin-shop.apk",
- "notes": "스킨 미리보기 추가 (크로마 색상·레벨별 효과 영상)",
- "sha256": "8f398c100bb8f35d54cf580c17c7d8bee34f435acd4a7c573d436dba6844a739",
- "size": 279737
+ "versionCode": 10,
+ "versionName": "1.9",
+ "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v1.9/valorant-skin-shop.apk",
+ "notes": "전적 '아쉬운 점' 분석 추가 (선데스·무데미지 데스·헤드샷/ADR·공격·수비 편차)",
+ "sha256": "dbe3935f626fe5b919a5880a0b8213d39f4b495eb2fa30e193e7a884524094fd",
+ "size": 283833
 }
