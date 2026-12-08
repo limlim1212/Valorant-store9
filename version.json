@@ -1,8 +1,8 @@
 {
- "versionCode": 10,
- "versionName": "1.9",
- "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v1.9/valorant-skin-shop.apk",
- "notes": "전적 '아쉬운 점' 분석 추가 (선데스·무데미지 데스·헤드샷/ADR·공격·수비 편차)",
- "sha256": "dbe3935f626fe5b919a5880a0b8213d39f4b495eb2fa30e193e7a884524094fd",
- "size": 283833
+ "versionCode": 11,
+ "versionName": "2.0",
+ "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.0/valorant-skin-shop.apk",
+ "notes": "v2.0 전체 성능·메모리 최적화: 고정 스레드 풀, 단일 복사 파일 I/O, 검색 디바운스·가상 스크롤, 미리보기 메모리 정리",
+ "sha256": "3dd6fa6a583dc0038b0ec7becb74db7d916ac19cafb1c335b44deea492513101",
+ "size": 287929
 }
