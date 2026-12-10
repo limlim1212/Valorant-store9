@@ -1,8 +1,8 @@
 {
- "versionCode": 13,
- "versionName": "2.1.1",
- "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.1.1/valorant-skin-shop.apk",
- "notes": "v2.1.1 장착 정보 수정: 라이엇이 playerloadout을 personalization v3로 옮기면서 기존 v2 호출이 404가 되던 문제를 v3 우선 + v2 대체 호출로 고쳤습니다. 무기 슬롯 카드와 스킨 목록·상세에 지금 장착한 스킨과 크로마(적용 이미지·크로마 이름·장착 중 표시)가 표시되고, 장착 정보를 못 받아도 보유 목록과 캐시는 그대로 보입니다.",
- "sha256": "c4a588309ad5f09380bfd385e12d3c86cca4603d5478bf7d35ff2a0b0d15778c",
+ "versionCode": 14,
+ "versionName": "2.1.2",
+ "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.1.2/valorant-skin-shop.apk",
+ "notes": "v2.1.2: 보유 탭 무기 슬롯마다 지금 장착한 스킨·크로마가 뜨고(적용 이미지·크로마 이름·장착 중 표시), 스킨 카드에도 '장착' 표시가 붙습니다. 장착 정보를 불러오는 주소를 라이엇의 새 personalization v3로 바꿔 '장착 정보를 불러오지 못했어요'가 뜨던 문제를 고쳤습니다(v2 대체 호출 포함). 보유 목록이 가끔 비던 문제도 함께 수정.",
+ "sha256": "5bdd3252be77d4eed02595c152df66489a15aecd5c781b613142929f90a64752",
  "size": 296121
 }
