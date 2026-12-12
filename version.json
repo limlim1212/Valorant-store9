@@ -1,8 +1,8 @@
 {
- "versionCode": 14,
- "versionName": "2.1.2",
- "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.1.2/valorant-skin-shop.apk",
- "notes": "v2.1.2: 보유 탭 무기 슬롯마다 지금 장착한 스킨·크로마가 뜨고(적용 이미지·크로마 이름·장착 중 표시), 스킨 카드에도 '장착' 표시가 붙습니다. 장착 정보를 불러오는 주소를 라이엇의 새 personalization v3로 바꿔 '장착 정보를 불러오지 못했어요'가 뜨던 문제를 고쳤습니다(v2 대체 호출 포함). 보유 목록이 가끔 비던 문제도 함께 수정.",
- "sha256": "5bdd3252be77d4eed02595c152df66489a15aecd5c781b613142929f90a64752",
- "size": 296121
+ "versionCode": 15,
+ "versionName": "2.2.0",
+ "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.2.0/valorant-skin-shop.apk",
+ "notes": "v2.2.0: 전적 탭에 📊 종합 통계 카드를 넣었습니다 — 최근 경기 기준 승률·K/D·평균 ACS·헤드샷·ADR·평균 킬, 모스트 요원 Top 3, 맵별 승률이 내 전적과 다른 사람 전적 모두에 나옵니다(데스매치·TDM은 승률 계산에서 제외). 닉네임#태그 검색이 만난 플레이어뿐 아니라 아무 유저나 대상으로 넓어졌고(라이엇 개발 키를 넣으면 계정 조회까지, 없으면 이유를 알려주고 tracker.gg로 넘김), 📊 트래커.gg 버튼으로 지금 보는 플레이어의 tracker.gg 프로필을 바로 엽니다.",
+ "sha256": "ff14821ea1b633ca0f9625f827f9ce41331ba3ca4b3d74ba5d68191f5c1da026",
+ "size": 300217
 }
