@@ -1,8 +1,8 @@
 {
- "versionCode": 15,
- "versionName": "2.2.0",
- "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.2.0/valorant-skin-shop.apk",
- "notes": "v2.2.0: 전적 탭에 📊 종합 통계 카드를 넣었습니다 — 최근 경기 기준 승률·K/D·평균 ACS·헤드샷·ADR·평균 킬, 모스트 요원 Top 3, 맵별 승률이 내 전적과 다른 사람 전적 모두에 나옵니다(데스매치·TDM은 승률 계산에서 제외). 닉네임#태그 검색이 만난 플레이어뿐 아니라 아무 유저나 대상으로 넓어졌고(라이엇 개발 키를 넣으면 계정 조회까지, 없으면 이유를 알려주고 tracker.gg로 넘김), 📊 트래커.gg 버튼으로 지금 보는 플레이어의 tracker.gg 프로필을 바로 엽니다.",
- "sha256": "786c8a95ff6ece0163a1e1fa45f585cffdd7bba70839e39054839f2d9f83fbb1",
- "size": 300217
+ "versionCode": 16,
+ "versionName": "2.3.0",
+ "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.3.0/valorant-skin-shop.apk",
+ "notes": "v2.3.0: 전적 탭 종합 통계 카드 맨 위에 🎯 트래커 점수(0~1000점 + S/A/B/C/D 등급)를 넣었습니다 — 승률·ACS·K/D·ADR·기여도(K+A)/R·헤드샷·선데스 비율을 각 구간에 맞춰 가중 합산한 앱 자체 점수이고(공식 tracker.gg 점수와 다름), '점수 구성 보기'를 누르면 지표별로 얼마씩 더해졌는지 보입니다. 경기 시트에는 그 판 점수도 나오고, 내 전적과 다른 사람 전적 모두에 적용됩니다. 데스매치·TDM은 라운드 지표가 없어 승률·점수 계산에서 빠지고, 기록이 모자라면 0 대신 '데이터 부족'으로 안내합니다.",
+ "sha256": "18e6bf3197e41fb8db2c35e0bd794b207e57623c19939ce3c1dbb5eb8bcd9990",
+ "size": 304313
 }
