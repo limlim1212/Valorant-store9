@@ -1,8 +1,8 @@
 {
- "versionCode": 20,
- "versionName": "2.5.0",
- "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.5.0/valorant-skin-shop.apk",
- "notes": "v2.5.0: 홈 화면에 4×2 '내 상점' 위젯을 추가했습니다. 오늘의 상점 4종(아이콘·이름·VP 가격·찜 ★ 표시)과 VP 잔액, 리셋 남은 시간을 위젯에서 바로 볼 수 있고, 위젯을 누르면 앱의 내 상점 탭이 열립니다. 위젯의 ↻ 버튼이나 매일 09:05 자동 갱신으로 최신 상점을 불러오며, 실패하면 저장된 상점을 유지합니다.",
- "sha256": "9552f64c8304cfb65aee4ec6d454657b1c74299e78728b98402ae2eade3cc69e",
- "size": 337544
+ "versionCode": 21,
+ "versionName": "2.5.1",
+ "url": "https://github.com/limlim1212/Valorant-store9/releases/download/v2.5.1/valorant-skin-shop.apk",
+ "notes": "v2.5.1: 홈 화면 '내 상점' 위젯에서 계정을 바로 전환할 수 있습니다. 계정이 2개 이상이면 헤더의 ◀ / ▶ 버튼(또는 계정 이름 탭)으로 위젯이 보여 주는 계정을 바꿀 수 있고, 계정별로 저장된 상점을 즉시 보여 주며 스냅샷이 없거나 오래된 계정은 백그라운드에서 새로고침합니다. 위젯을 누르면 위젯에서 보고 있던 계정의 내 상점이 앱에서 열립니다.",
+ "sha256": "0c75068465c9b0919d736d01ac7836ca2f06cae1a7c6a86bfca02dbc12b69446",
+ "size": 341719
 }
